@@ -22,6 +22,7 @@ def split_tickets(seed: int = SPLIT_SEED):
     )
     return train, validation, test
 
+
 def sample_training(train: pd.DataFrame, n: int, seed: int) -> pd.DataFrame:
     if n == len(train):
         return train.sample(frac=1, random_state=seed)

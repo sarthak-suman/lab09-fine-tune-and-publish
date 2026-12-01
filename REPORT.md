@@ -1,0 +1,11 @@
+# Report for the Lakeshore Bike Share support lead
+
+With 300 training tickets, full DistilBERT averaged 91.39% validation accuracy versus 86.25% for TF-IDF with logistic regression. On the 240 held-out test tickets, the final models scored 88.75% and 85.83%, respectively. Their test macro F1 scores were 0.8856 and 0.8540. Full fine-tuning correctly routed 213 test tickets, seven more than TF-IDF.
+
+The learning curve shows that the advantage depended on the amount of training data. At 50 tickets, TF-IDF averaged 67.22% and full DistilBERT averaged 64.72%. At 100 tickets, they reached 80.00% and 79.58%, respectively. Their ranges across seeds overlapped at both sizes. At 300 tickets, full DistilBERT reached 90.00–93.33% across seeds, while TF-IDF reached 82.50–90.00%. Head-only DistilBERT averaged 79.44% at that size. Updating the pretrained layers was associated with a higher mean under the settings I tested, although the two variants also used different learning rates.
+
+One possible explanation is that the generator reuses wording, which gives TF-IDF recognizable words and phrases even with small samples. I checked the strength of that baseline across all three sample sizes. A second possibility is that the small training samples make fine-tuning sensitive to which rows are drawn. I checked that by repeating the comparison with three seeds. At 50 tickets, full DistilBERT ranged from 57.50% to 72.50%. The generator also produces vague messages. For example, a request for help with a recent ride does not identify a mechanical fault on its own.
+
+On the separate 40-message evaluation set, full DistilBERT classified 38 correctly (95.00%), while TF-IDF classified 26 correctly (65.00%). The gap was larger than on the generated test set. That result shows that the comparison changed with the wording and composition of the evaluation set. Forty examples are too few to estimate live performance reliably.
+
+I would pilot full DistilBERT as a routing suggestion with an agent reviewing the queue before acting. I would revisit that choice if a larger sample of real tickets showed that TF-IDF delivered similar routing quality with less compute. These experiments leave real-world accuracy and the effect on agent workload open.

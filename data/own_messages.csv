@@ -1,0 +1,41 @@
+text,label
+"Two withdrawals landed for yesterday's trip, one at 8:11 and one at 8:13. Can you check the second one?",billing
+"When will the refund reach my card?",billing
+"The student promo showed up at checkout but I paid the regular price anyway.",billing
+"Could you email me a receipt that shows the tax separately? I need it for work.",billing
+"I switched to the monthly plan and now both plans show a payment this week.",billing
+"Is the $20 on my card a deposit or did I actually spend that much?",billing
+"My bank shows a payment even though I backed out before starting the trip.",billing
+"Got an overdue notice for a balance I already paid on Tuesday.",billing
+"Can someone explain the extra $4 on my reciept?",billing
+"I added money to my ride balance yesterday. The bank payment cleared but the balance is still zero.",billing
+"The back wheel scrapes against the frame every time it turns.",bike_fault
+"Right pedal cracked halfway through my ride.",bike_fault
+"I could squeeze the left brake lever all the way to the grip and the bike barely slowed.",bike_fault
+"The basket has a sharp edge that tore my bag.",bike_fault
+"Every time I put any weight on the saddle it tilts backward.",bike_fault
+"The motor helped for the first block and then started cutting in and out on flat ground.",bike_fault
+"Front tyre went soft before I got to the next light.",bike_fault
+"The kickstand drops down on its own when I go over a bump.",bike_fault
+"The grip on the right side spins around when I hold it.",bike_fault
+"The shifter is stuck between two gears and the chain jumps if I pedal hard.",bike_fault
+"App says there are five bikes at Kipling, but every slot was empty when I got there.",station
+"Any idea when the racks by the library are reopening?",station
+"The touchscreen at the kiosk is on but nothing happens when I tap Start.",station
+"I tried three empty slots and none would latch when I pushed the bike in.",station
+"The station pin led me to the back entrance. Are the docks actually on the other side?",station
+"Every return slot near the arena is taken. Where's the next station?",station
+"Slot 4 flashes red even when there's nothing parked in it.",station
+"There's a construction fence around the whole rack on the north side of the street.",station
+"The dock at the park took the bike and beeped, but the trip still shows as open.",station
+"The QR sticker on the rental kiosk is scraped off. Is there another way to start there?",station
+"I got a new number and the sign-in code keeps going to my old one.",account
+"Passwrod reset link takes me back to the same page.",account
+"Can you change the name on my profile? It still has my old surname.",account
+"I signed up with Apple on my old phone. How do I get into that same account on Android?",account
+"It says my account is locked after too many tries. How long before I can sign in again?",account
+"The app forgets who I am every time I close it.",account
+"I accidentally registered twice with two different emails. Can those profiles be combined?",account
+"The email confirmation button just opens a blank page.",account
+"How do I remove my emergency contact from my profile?",account
+"I requested a login code twice and both texts showed up after the code had expired.",account

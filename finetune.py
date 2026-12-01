@@ -54,7 +54,9 @@ def fit_distilbert(sample, validation, *, head_only, seed, epochs, learning_rate
     )
 
     model.base_model.requires_grad_(not head_only)
-    trainable = [parameter for parameter in model.parameters() if parameter.requires_grad]
+    trainable = [
+        parameter for parameter in model.parameters() if parameter.requires_grad
+    ]
     optimizer = torch.optim.AdamW(trainable, lr=learning_rate)
 
     train_loader = make_loader(sample, tokenizer, shuffle=True)
